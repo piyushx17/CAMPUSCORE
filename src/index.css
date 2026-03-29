@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #FFFFFF;
+  color: #0F172A;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-brand-blue text-white font-semibold px-5 py-2.5 rounded-xl
+           hover:bg-brand-bluedark transition-all duration-200
+           flex items-center gap-2 text-sm;
+  }
+  .btn-green {
+    @apply bg-brand-green text-white font-semibold px-5 py-2.5 rounded-xl
+           hover:bg-brand-greendark transition-all duration-200
+           flex items-center gap-2 text-sm;
+  }
+  .btn-outline {
+    @apply border border-gray-200 text-gray-600 font-medium px-5 py-2.5
+           rounded-xl hover:bg-gray-50 transition-all duration-200 text-sm;
+  }
+  .card {
+    @apply bg-white border border-gray-100 rounded-2xl shadow-sm;
+  }
+  .input-field {
+    @apply w-full bg-gray-50 border border-gray-200 text-gray-900
+           placeholder-gray-400 rounded-xl px-4 py-3 text-sm
+           focus:outline-none focus:ring-2 focus:ring-brand-blue
+           focus:border-transparent transition-all duration-200;
+  }
+  .section-tag {
+    @apply inline-block bg-brand-bluelight text-brand-blue text-xs
+           font-semibold px-3 py-1.5 rounded-full uppercase tracking-wide;
+  }
+  .green-tag {
+    @apply inline-block bg-brand-greenlight text-brand-green text-xs
+           font-semibold px-3 py-1.5 rounded-full uppercase tracking-wide;
+  }
+}
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #F8FAFC; }
+::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: #94A3B8; }

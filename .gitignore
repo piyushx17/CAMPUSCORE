@@ -1,0 +1,54 @@
+# ───────────── Logs ─────────────
+logs
+*.log
+*.log.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ───────────── Dependencies ─────────────
+node_modules
+
+# ───────────── Build outputs ─────────────
+dist
+dist-ssr
+
+# ───────────── Local config ─────────────
+*.local
+
+# ───────────── Environment files (IMPORTANT) ─────────────
+.env
+.env.*
+!.env.example
+
+# ───────────── Cache / temp ─────────────
+.cache
+.tmp
+.temp
+node_modules/.cache
+.vite
+
+# ───────────── Coverage / testing ─────────────
+coverage
+
+# ───────────── OS files ─────────────
+.DS_Store
+Thumbs.db
+
+# ───────────── Editor directories and files ─────────────
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ───────────── Misc ─────────────
+*.pid
+*.seed
+*.pid.lock
