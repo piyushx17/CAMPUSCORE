@@ -1,16 +1,64 @@
-# React + Vite
+:::writing{variant=“standard” id=“ccore03”}
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🎓 CampusCore
 
-Currently, two official plugins are available:
+CampusCore is a unified academic platform designed for universities to manage everything in one place — from attendance to messaging.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+⸻
 
-## React Compiler
+🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+👨‍🎓 Student
+	•	Dashboard & Profile
+	•	Section Selection & Swap System
+	•	Subject Rooms (like Google Classroom)
+	•	Messaging System
+	•	Calendar
 
-## Expanding the ESLint configuration
+👨‍🏫 Faculty
+	•	Section Management
+	•	Attendance Tracking
+	•	Assignment Management
+	•	Group Messaging with controls (mute, remove, pin)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🛠 Admin
+	•	Manage Students, Faculty, Sections
+	•	Reports & Broadcast System
+
+⸻
+
+🛠 Tech Stack
+	•	React (Vite)
+	•	Tailwind CSS
+	•	React Router
+	•	Lucide Icons
+
+⸻
+
+📦 Installation
+git clone https://github.com/piyushx17/campuscore.git
+cd campuscore
+npm install
+npm run dev
+
+🧠 Future Scope
+	•	Backend Integration
+	•	Real-time Messaging
+	•	Authentication System
+	•	Scalable architecture for large campuses
+
+⸻
+
+👤 Author
+
+Piyush Pandey
+CSE @ KIIT University
+
+⸻
+
+⭐ Feedback
+
+Feel free to test and report bugs!
+:::
+
+⸻
