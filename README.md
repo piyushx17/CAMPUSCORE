@@ -30,7 +30,7 @@
 
 <br/>
 
-[🚀 View Live Demo](#) · [📄 Read the Report](#project-report) · [🐛 Report a Bug](https://github.com/piyushx17/campuscore/issues) · [✨ Request a Feature](https://github.com/yourusername/campuscore/issues)
+[🚀 View Live Demo](#) · [📄 Read the Report](#project-report) · [🐛 Report a Bug](https://github.com/piyushx17/campuscore/issues) · [✨ Request a Feature](https://github.com/piyushx17/campuscore/issues)
 
 </div>
 
